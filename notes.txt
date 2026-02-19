@@ -1,0 +1,2 @@
+Screenshot check: App looks good. Hamburger menu (left), plus button (center), settings (right) all visible.
+No TypeScript errors. Dev server running. Need to run tests next.
